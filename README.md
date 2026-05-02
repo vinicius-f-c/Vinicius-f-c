@@ -1,16 +1,20 @@
-## Hi there 👋
+<h1 align="center">🧑‍💻 Vinicius  </h1>
 
-<!--
-**vinicius-f-c/Vinicius-f-c** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  🧠 Estudante de programação <br>
+  🐍 Aprendendo Python
+</p>
 
-Here are some ideas to get you started:
+<hr>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2>🧠 Sobre mim</h2>
+
+<p>
+Sou estudante de ADSIS, focado em evoluir constantemente e desenvolver minhas habilidades na área de tecnologia. Atualmente estou aprendendo Python e possuo básicos conhecimentos das linguagens C, HTML e CSS.
+</p>
+
+<hr>
+
+<p align="center">
+  ¯\_(ツ)_/¯
+</p>
