@@ -2,7 +2,7 @@
 
 <p align="center">
   🧠 Estudante de programação <br>
-  🐍 Aprendendo Python
+  🐍 Aprendendo Python e Front End
 </p>
 
 <hr>
